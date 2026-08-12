@@ -4,10 +4,10 @@ Marketing site for **Sortand** — vision AI for poultry sorting (formerly Parva
 
 Static one-page site served by **GitHub Pages** at https://sortand.com.
 
-## The name
-The brand is the wordplay: *sort **and*** — sort **and** act, sort **and** count, sort **and** learn,
-sort **and** prove. Sorting is a decision; the "and" is what you do with it. The hero headline
-rotates through those verbs, and the "The difference" section is built around the four of them.
+## Positioning
+The site is written for hatchery customers. It leads with automated chick sexing and sorting,
+production throughput, operational benefits, and a production-demo call to action. The broader
+data and biological-selection thesis belongs in investor materials rather than the homepage.
 
 ## Structure
 - `index.html` — the landing page (self-contained: inline CSS, no build step, no dependencies).
